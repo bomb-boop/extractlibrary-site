@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "drafts": [
+    {
+      "date": "2026-11-29",
+      "channel": "blog",
+      "title": "같은 식물인데 왜 다를까 — 추출 방식이 가르는 품질의 차이",
+      "status": "pending-review",
+      "path": "drafts/2026-11-29-extraction-method-and-purity.md"
+    },
     {
       "date": "2026-11-28",
       "channel": "sns",
