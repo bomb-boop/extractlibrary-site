@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "drafts": [
+    {
+      "date": "2026-12-01",
+      "channel": "blog",
+      "title": "묽은 제형부터 발라야 하는 이유 — 스킨케어 순서에 숨은 점도의 과학",
+      "status": "pending-review",
+      "path": "drafts/2026-12-01-viscosity-based-skincare-layering-order.md"
+    },
     {
       "date": "2026-11-30",
       "channel": "sns",
