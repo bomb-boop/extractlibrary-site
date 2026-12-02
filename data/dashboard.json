@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "drafts": [
+    {
+      "date": "2026-12-02",
+      "channel": "sns",
+      "title": "짐을 줄여도 리추얼은 그대로 — 연말 여행길 2단계 루틴, EXTRACT LIBRARY 인스타그램 카피",
+      "status": "pending-review",
+      "path": "drafts/2026-12-02-year-end-travel-two-step-packing.md"
+    },
     {
       "date": "2026-12-01",
       "channel": "blog",
