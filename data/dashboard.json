@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "drafts": [
+    {
+      "date": "2026-12-03",
+      "channel": "blog",
+      "title": "그린등급 성분과 저자극 완제품은 같은 말이 아닙니다 — 성분 평가와 제품 검증의 차이",
+      "status": "pending-review",
+      "path": "drafts/2026-12-03-ingredient-grade-vs-finished-product-testing.md"
+    },
     {
       "date": "2026-12-02",
       "channel": "sns",
