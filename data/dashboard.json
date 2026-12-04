@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "drafts": [
+    {
+      "date": "2026-12-04",
+      "channel": "sns",
+      "title": "회식 후에도 리추얼은 미루지 마세요 — 연말 2단계 회복 루틴, EXTRACT LIBRARY 인스타그램 카피",
+      "status": "pending-review",
+      "path": "drafts/2026-12-04-year-end-gathering-two-step-recovery.md"
+    },
     {
       "date": "2026-12-03",
       "channel": "blog",
