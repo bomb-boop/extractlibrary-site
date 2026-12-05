@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "drafts": [
+    {
+      "date": "2026-12-05",
+      "channel": "blog",
+      "title": "전성분표 맨 위에 적힌 이름들이 하는 일 — 베이스 성분이라는 설계",
+      "status": "pending-review",
+      "path": "drafts/2026-12-05-base-ingredient-function-explained.md"
+    },
     {
       "date": "2026-12-04",
       "channel": "sns",
