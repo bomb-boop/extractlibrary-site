@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "drafts": [
+    {
+      "date": "2026-12-07",
+      "channel": "blog",
+      "title": "인증마크가 많을수록 안전할까 — 성분 인증과 완제품 임상시험 사이의 공백",
+      "status": "pending-review",
+      "path": "drafts/2026-12-07-certification-marks-vs-clinical-testing.md"
+    },
     {
       "date": "2026-12-06",
       "channel": "sns",
