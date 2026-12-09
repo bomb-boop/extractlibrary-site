@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "drafts": [
+    {
+      "date": "2026-12-09",
+      "channel": "blog",
+      "title": "'과일 컴플렉스'라는 이름 뒤에 적힌 성분들 — 복합원료가 전성분표에 풀어지는 방식",
+      "status": "pending-review",
+      "path": "drafts/2026-12-09-complex-ingredient-inci-disclosure.md"
+    },
     {
       "date": "2026-12-07",
       "channel": "blog",
