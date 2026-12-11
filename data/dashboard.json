@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "drafts": [
+    {
+      "date": "2026-12-11",
+      "channel": "blog",
+      "title": "피부가 수분을 잃는 속도 — 경피수분손실량(TEWL)이 말해주는 것",
+      "status": "pending-review",
+      "path": "drafts/2026-12-11-transepidermal-water-loss-explained.md"
+    },
     {
       "date": "2026-12-09",
       "channel": "blog",
