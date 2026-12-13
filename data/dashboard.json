@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "drafts": [
+    {
+      "date": "2026-12-13",
+      "channel": "blog",
+      "title": "유기자차와 무기자차, 세안 난이도가 다른 이유",
+      "status": "pending-review",
+      "path": "drafts/2026-12-13-uv-filter-type-cleansing-difficulty.md"
+    },
     {
       "date": "2026-12-12",
       "channel": "sns",
