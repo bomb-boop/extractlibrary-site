@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "drafts": [
+    {
+      "date": "2026-12-15",
+      "channel": "blog",
+      "title": "같은 성분명인데 품질이 다르다? — 원료 등급(Grade)이라는 변수",
+      "status": "pending-review",
+      "path": "drafts/2026-12-15-raw-material-grade-quality-difference.md"
+    },
     {
       "date": "2026-12-14",
       "channel": "sns",
