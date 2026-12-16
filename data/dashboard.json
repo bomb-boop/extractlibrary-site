@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "drafts": [
+    {
+      "date": "2026-12-16",
+      "channel": "sns",
+      "title": "연말 업무 마감, 하루를 닫는 건 세안부터 — 병풀 클렌징 워터 인스타그램 카피",
+      "status": "pending-review",
+      "path": "drafts/2026-12-16-year-end-closing-ritual-cleansing-water.md"
+    },
     {
       "date": "2026-12-15",
       "channel": "blog",
