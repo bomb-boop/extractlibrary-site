@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "drafts": [
+    {
+      "date": "2026-12-17",
+      "channel": "blog",
+      "title": "성분이 '자연에서 왔다'는 말, 무엇으로 증명할까 — 천연유래지수라는 기준",
+      "status": "pending-review",
+      "path": "drafts/2026-12-17-natural-origin-index-explained.md"
+    },
     {
       "date": "2026-12-16",
       "channel": "sns",
