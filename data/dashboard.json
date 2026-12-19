@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "drafts": [
+    {
+      "date": "2026-12-19",
+      "channel": "blog",
+      "title": "촉촉하다는 느낌 말고 숫자로 — 피부 수분량을 측정하는 방법들",
+      "status": "pending-review",
+      "path": "drafts/2026-12-19-corneometer-moisture-measurement.md"
+    },
     {
       "date": "2026-12-18",
       "channel": "sns",
